@@ -7,7 +7,7 @@
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-red.svg)](https://pytorch.org/)
 [![GitHub release](https://img.shields.io/github/v/release/voltwizeshea/hijoluminic-ans)](https://github.com/voltwizeshea/hijoluminic-ans/releases)
 [![arXiv](https://img.shields.io/badge/arXiv-XXXX.XXXXX-b31b1b.svg)](https://arxiv.org/abs/XXXX.XXXXX)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20510175.svg)](https://doi.org/10.5281/zenodo.20510175)
 [![Provenance](https://img.shields.io/badge/provenance-verified-green.svg)](verifymy.py)
 
 ---
@@ -128,7 +128,7 @@ Neural Signals → Site Encoding → H-ANS → Branch Generation → Collapse �
 This repository contains original research protected by:
 
 - **GitHub Release**: [v0.1.0](https://github.com/voltwizeshea/hijoluminic-ans/releases/tag/v0.1.0) — timestamped prior art (June 2, 2026)
-- **Zenodo DOI**: Pending (auto-assigned by Zenodo upon GitHub release)
+- **Zenodo DOI**: [10.5281/zenodo.20510175](https://doi.org/10.5281/zenodo.20510175) — timestamped prior art
 - **Defensive Publication**: Technical disclosure at [DISCLOSURE.md](DISCLOSURE.md) — arXiv-ready
 - **Provisional Patent Application**: Prepared at [PROVISIONAL_PATENT.md](PROVISIONAL_PATENT.md) — 15 claims covering:
   - Fractal resonance collapse for anomaly detection (Claims 1-6)
