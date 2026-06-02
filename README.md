@@ -5,9 +5,10 @@
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-red.svg)](https://pytorch.org/)
+[![GitHub release](https://img.shields.io/github/v/release/voltwizeshea/hijoluminic-ans)](https://github.com/voltwizeshea/hijoluminic-ans/releases)
 [![arXiv](https://img.shields.io/badge/arXiv-XXXX.XXXXX-b31b1b.svg)](https://arxiv.org/abs/XXXX.XXXXX)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
-[![Provenance](https://img.shields.io/badge/provenance-3732a5a3--05c9--43c7--be45--4746df4962b1-green.svg)](verifymy.py)
+[![Provenance](https://img.shields.io/badge/provenance-verified-green.svg)](verifymy.py)
 
 ---
 
@@ -126,11 +127,13 @@ Neural Signals → Site Encoding → H-ANS → Branch Generation → Collapse �
 
 This repository contains original research protected by:
 
-- **Defensive Publication**: Technical disclosure filed via arXiv (XXXX.XXXXX) and GitHub/Zenodo (DOI: 10.5281/zenodo.XXXXXXX)
-- **Provisional Patent Application**: Filed with USPTO (Application #XX/XXX,XXX) covering:
-  - Fractal resonance collapse for anomaly detection (Claim 1-6)
-  - Perceptual uncertainty quantification for BCI (Claim 7-8)
-  - Two-stream neural architecture with complex mass (Claim 9-10)
+- **GitHub Release**: [v0.1.0](https://github.com/voltwizeshea/hijoluminic-ans/releases/tag/v0.1.0) — timestamped prior art (June 2, 2026)
+- **Zenodo DOI**: Pending (auto-assigned by Zenodo upon GitHub release)
+- **Defensive Publication**: Technical disclosure at [DISCLOSURE.md](DISCLOSURE.md) — arXiv-ready
+- **Provisional Patent Application**: Prepared at [PROVISIONAL_PATENT.md](PROVISIONAL_PATENT.md) — 15 claims covering:
+  - Fractal resonance collapse for anomaly detection (Claims 1-6)
+  - Perceptual uncertainty quantification for BCI (Claims 7-8)
+  - Two-stream neural architecture with complex mass (Claims 9-10)
 - **Copyright**: Source code © 2026. All rights reserved.
 
 **License**: AGPL v3 (free for academic and non-commercial use. Commercial licensing available.)
@@ -158,6 +161,7 @@ This repository contains original research protected by:
 [Name] — [Affiliation]
 Contact: [email]
 Date of first reduction to practice: June 2, 2026
+Provenance dogtag: `3732a5a3-05c9-43c7-be45-4746df4962b1`
 
 ---
 
