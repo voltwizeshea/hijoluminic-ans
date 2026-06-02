@@ -1,0 +1,26 @@
+{
+    "title": "H-ANS: Hijoluminic Artificial Neural System",
+    "description": "Two-stream quantum-inspired neural architecture with Schrödinger (Clifford algebra, fractal complex mass) and Path-Integral (branch superposition, geometric phase) streams fused via CollapseOfLight fractal resonance. Includes zero-day anomaly detector (frequency-domain) and BCI neural superposition model.",
+    "creators": [
+        {
+            "name": "H-ANS Project",
+            "affiliation": "Independent Research"
+        }
+    ],
+    "keywords": [
+        "neural-networks",
+        "quantum-inspired",
+        "anomaly-detection",
+        "bci",
+        "fractal",
+        "unsupervised-learning",
+        "path-integral",
+        "clifford-algebra"
+    ],
+    "license": "MIT",
+    "upload_type": "software",
+    "access_right": "open",
+    "communities": [
+        {"identifier": "zenodo"}
+    ]
+}
