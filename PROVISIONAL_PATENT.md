@@ -2,9 +2,10 @@
 
 ## Fractal Resonance Collapse for Unsupervised Anomaly Detection and Perceptual Uncertainty Quantification
 
-**Inventor:** [Full Legal Name]
-**Citizenship:** [Country]
-**Correspondence Address:** [Address]
+**Inventor:** Shea Johnstone
+**Citizenship:** Canada / United States
+**Correspondence Address:** [Insert mailing address for USPTO correspondence]
+**Pro Se Applicant:** Yes (no attorney — micro entity filing)
 **Title:** SYSTEMS AND METHODS FOR FRACTAL RESONANCE COLLAPSE IN NEURAL NETWORKS FOR UNSUPERVISED ANOMALY DETECTION AND UNCERTAINTY QUANTIFICATION
 
 **Filing Date:** [To be filed — priority date established by this document]
@@ -60,15 +61,15 @@ The invention has immediate commercial applications in network security (zero-da
 
 ### BRIEF DESCRIPTION OF THE DRAWINGS
 
-**FIG. 1** illustrates the overall method for fractal resonance collapse anomaly detection.
+**FIG. 1** illustrates the overall H-ANS two-stream architecture showing the Schr&ouml;dinger and Path Integral streams fusing at the CollapseOfLight module. (See file: `figures/fig1_architecture.pdf`)
 
-**FIG. 2** illustrates the frequency-domain transformation process.
+**FIG. 2** illustrates the Zero-Day Detector results showing anomaly score separation between normal and zero-day traffic, collapse entropy comparison, and detection performance metrics. (See file: `figures/fig2_zeroday.pdf`)
 
-**FIG. 3** illustrates the CollapseOfLight module.
+**FIG. 3** illustrates the CollapseOfLight module and BCI Neural Superposition results showing perceptual uncertainty by stimulus type and clinical biomarker patterns. (See file: `figures/fig3_bci.pdf`)
 
-**FIG. 4** illustrates the two-stream neural architecture for perceptual uncertainty quantification.
+**FIG. 4** illustrates the fractal mass parameterization showing uncertainty encoding via inverse fold gaps, frequency domain signatures of normal vs. anomalous traffic, Born-rule collapse distributions, and the detection phase space summary. (See file: `figures/fig4_fractal_mass.pdf`)
 
-**FIG. 5** illustrates the zero-day detection system deployed as a network sensor.
+**FIG. 5** illustrates the path integral constructive interference mechanism showing amplitude growth during training, branch action minimization, and the quantum interference schematic. (See file: `figures/fig5_path_integral.pdf`)
 
 ---
 

@@ -1,0 +1,29 @@
+ID,Name,Tier,Demo Type,Contact Name,Email,Alt Email,Method,URL,Notes
+CS-001,CrowdStrike,1,zeroday,CrowdStrike Technology Alliances Team,marketplace@crowdstrike.com,support@crowdstrike.com,partner-program,https://www.crowdstrike.com/en-us/partner-program/become-a-partner/,"Falcon platform integration. AI-native endpoint detection. Submit tech partner application first, then Concept Document."
+PAN-001,Palo Alto Networks,1,zeroday,NextWave Technology Partner Team,techpartnerportal@paloaltonetworks.com,,partner-program,https://technologypartners.paloaltonetworks.com/English/Onboarding/Account,Cortex XSIAM marketplace. Precision AI platform. Apply as tech partner first.
+MS-001,Microsoft Security,1,zeroday,Microsoft Security Partner Team,,,partner-program,https://partner.microsoft.com/en-us/partnership/security,Microsoft Partner Center → ISV Connect → Azure Marketplace listing. No direct email available.
+CISCO-001,Cisco/Splunk,1,zeroday,Cisco Security Business Development,,,partner-program,https://partners.cisco.com/,Splunk SIEM integration. Apply through Cisco Partner Program.
+ZS-001,Zscaler,2,zeroday,Zscaler Technology Partner Team,,,partner-program,https://www.zscaler.com/partners/become-a-partner,Cloud Sandbox integration. Zero Trust Exchange platform.
+SN-001,SentinelOne,2,zeroday,SentinelOne Technology Alliance,partners@sentinelone.com,,partner-program,https://www.sentinelone.com/partners/become-a-partner/,Purple AI autonomous security. Direct email available.
+DT-001,Darktrace,2,zeroday,Darktrace Defenders Partner Program,partners@darktrace.com,media@darktrace.com,email,https://www.darktrace.com/partners,Direct email for partnership inquiries. Also +1 929 316 4384.
+RPD-001,Rapid7,2,zeroday,Rapid7 Partner Team,partners@rapid7.com,,email,https://www.rapid7.com/partners/become-a-partner/,Command Platform integration. Direct email.
+OPS-001,OPSWAT,3,zeroday,OPSWAT Partner Team,partners@opswat.com,,email,https://www.opswat.com/partners,MetaDefender Aether. OEM partnership opportunity.
+WIZ-001,Wiz (Google),3,zeroday,Wiz Partner Team,partners@wiz.io,,email,https://www.wiz.io/partners,"Cloud security leader, acquired by Google. Direct email."
+TREND-001,Trend Micro,3,zeroday,Trend Micro Partner Program,partnerinfo@trendmicro.com,,email,https://www.trendmicro.com/en/business/partners.html,Trend Cybertron AI platform. Integration opportunity.
+FTNT-001,Fortinet,3,zeroday,Fortinet Technology Partner Team,partnerinfo@fortinet.com,,email,https://www.fortinet.com/partners/partner-program,FortiGate NGFW integration. Mid-market leader.
+CHKP-001,Check Point Software,3,zeroday,Check Point Technology Partners,,,partner-program,https://www.checkpoint.com/partners/technology-partners/,"Quantum NGFW, CloudGuard. Partner portal only."
+CISA-001,CISA (DHS),4,zeroday,CISA Industry Engagement,csd_cb.vendoroutreach@cisa.dhs.gov,csd_cb.acqbudg@cisa.dhs.gov,email,https://myservices.cisa.gov/iep,Must use Industry Engagement Platform. Capability meetings available.
+DHS-001,DHS S&T Directorate,4,zeroday,DHS S&T Office of Industry Partnerships,SandT.Innovation@hq.dhs.gov,,email,https://www.dhs.gov/science-and-technology/work-with-st,SBIR/STTR funding available. R&D partnerships.
+AWS-001,AWS Security,5,zeroday,AWS ISV Partner Team,,,partner-program,https://aws.amazon.com/partners/,AWS Marketplace listing. GuardDuty integration. ISV program.
+GCP-001,Google Cloud Security,5,zeroday,Google Cloud Partner Team,,,partner-program,https://cloud.google.com/partners,Chronicle Security integration. Partner program.
+NLK-001,Neuralink,1,bci,Neuralink Business Development,patientregistry@neuralink.com,careers@neuralink.com,email,https://neuralink.com,21 patients across 4 countries. 3000-electrode next-gen. Partnership inquiry to registry email.
+SYN-001,Synchron,1,bci,Synchron Business Development,info@synchron.com,,email,https://www.synchron.com,Stentrode endovascular BCI. $200M Series D. Building clinical partnerships.
+PREC-001,Precision Neuroscience,1,bci,Precision Neuroscience Partnerships,info@precisionneuro.io,,email,https://precisionneuro.io,Layer 7 cortical interface. Medtronic partnership. Direct email to info@.
+BLK-001,Blackrock Neurotech,1,bci,Blackrock Neurotech Partnerships,info@blackrockneurotech.com,,email,https://blackrockneurotech.com,"Neuralace 10,000 channels. $200M Tether investment. DARPA partner."
+NEUR-001,Neurable,2,bci,Ramses Alcaide (CEO) / Neurable Partnerships,,,email,https://neurable.com,OEM licensing platform. $65M total funding. OEM integration model fits our approach.
+EMO-001,EMOTIV,2,bci,EMOTIV Business Development,info@emotiv.com,,email,https://www.emotiv.com,Largest consumer EEG platform. API integration opportunity.
+KRN-001,Kernel,2,bci,Kernel Partnerships,info@kernel.com,,email,https://www.kernel.com,Non-invasive BCI (fNIRS). Cognitive measurement. Research collaboration.
+MDT-001,Medtronic Neuromodulation,3,bci,Medtronic Neuromodulation BD,,,partner-program,https://www.medtronic.com/neuromodulation,DBS market leader. Already partnered with Precision Neuroscience. Approach via Precision relationship.
+BSX-001,Boston Scientific Neuromodulation,3,bci,Boston Scientific BD,,,email,https://www.bostonscientific.com/neuromodulation,Competitive DBS/neurostimulation. Contact via web form.
+NIH-001,NIH BRAIN Initiative,4,bci,BRAIN Initiative Program Officers,braininitiative@nih.gov,,email,https://braininitiative.nih.gov,$500M+ federal initiative. SBIR/STTR funding mechanism.
+DARPA-001,DARPA BTO,4,bci,DARPA BTO Program Managers,,,portal,https://www.darpa.mil/work-with-us,BAA process for next-gen BCI. Neuralace partnership.
